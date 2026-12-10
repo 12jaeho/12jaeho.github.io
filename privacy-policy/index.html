@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy - Creator Desktop Upload &amp; Comment Manager</title>
+<style>body{font-family:system-ui,sans-serif;max-width:820px;margin:0 auto;padding:24px;line-height:1.6;color:#222}nav{margin-bottom:24px;font-size:15px}h1{font-size:28px}h2{font-size:18px;margin-top:28px}a{color:#1a5fb4}</style>
+</head><body>
+<header><strong>Creator Desktop Upload &amp; Comment Manager</strong></header>
+<nav><a href="/">Home</a> · <a href="/privacy-policy/">Privacy Policy</a> · <a href="/terms-of-service/">Terms of Service</a></nav>
+<h1>Privacy Policy</h1>
+<p>Last Updated: December 10, 2026</p>
+<p>This Privacy Policy describes how Creator Desktop Upload &amp; Comment Manager ("the Application"), operated solely by the operator, accesses, uses, stores, transmits, and deletes data obtained through YouTube API Services.</p>
+<h2>1. Scope and Private Use</h2>
+<p>The Application is a Windows desktop program (built with Python and tkinter with the help of AI coding tools) used exclusively by its owner (the operator) to manage 33 YouTube channels owned by the same creator. It is not a public service, has no third-party users, and includes no sales or advertisements.</p>
+<h2>2. Google User Data Accessed and Purpose of Use</h2>
+<p>Through OAuth 2.0 authorization granted for each of the 33 creator-owned channels (using a single Google Cloud project), the Application accesses only the data necessary for channel management:</p>
+<ul><li>Video Upload &amp; Metadata Management: Uploading creator-made videos privately (videos.insert), setting thumbnails (thumbnails.set), marking "no paid promotion" status (videos.update with paidProductPlacementDetails), checking for duplicate uploads (channels.list, playlistItems.list), counting unpublished videos (channels.list, playlistItems.list, videos.list), and fixing occasional title typos (videos.list, videos.update with snippet).</li><li>Owner First-Comment Posting: Checking video publication status (videos.list) and posting a pre-written first comment by the channel owner onto the owner's own video (commentThreads.insert). The Application only posts the comment and does not pin it.</li><li>Viewer Comment Collection &amp; Manual Reply Drafting: Polling channel comments hourly (channels.list, commentThreads.list, and videos.list when new comments appear). To generate suggested reply drafts, the viewer comment text and video title are sent to an external AI service provider (Anthropic Claude, or Google Gemini depending on settings) solely to generate draft replies and not for model training or sale. Replies are posted (comments.insert) only after the operator explicitly reviews and approves each reply individually in the desktop interface; there is no automatic posting.</li><li>Retention Analytics: Retrieving audience retention analytics once per day via the YouTube Analytics API.</li></ul>
+<h2>3. Local Storage, External AI Processing, and No Selling</h2>
+<ul><li>All OAuth tokens, upload records (video ID and upload status of the operator's own videos on the operator's own channels), and collected viewer comments are stored exclusively on the operator's local Windows PC.</li><li>OAuth tokens and upload logs are not transmitted to any external third-party server (beyond direct authorized API requests to Google/YouTube APIs).</li><li>When drafting replies to viewer comments, only the comment text and video title are transmitted to the configured external AI provider (Anthropic Claude, or Google Gemini depending on settings). This data is transmitted strictly for generating reply drafts and for no other purpose.</li><li>We do not collect personal information of other individuals for profiling, and we do not sell, rent, trade, or share any Google user data or viewer data with any third party, except the reply-drafting transmission described above.</li></ul>
+<h2>4. Data Retention and 30-Day Refresh/Deletion Rule</h2>
+<ul><li>Upload records (video ID and upload status of the operator's own videos on the operator's own channels) are stored locally on the operator's PC to verify upload results, prevent duplicate uploads, and check the timing for posting the first comment.</li><li>Any data retrieved from YouTube API Services is refreshed every 30 days or deleted if no longer needed.</li><li>Third-party viewer comment data collected for reply drafting is stored locally only for that purpose and is deleted once it is older than 30 days (or sooner if no longer needed).</li></ul>
+<h2>5. Revoking Access</h2>
+<p>Authorized channel access can be revoked at any time via the Google Security Settings permissions page:</p>
+<p><a href="https://security.google.com/settings/security/permissions">https://security.google.com/settings/security/permissions</a></p>
+<h2>6. Third-Party Terms and Privacy Policies</h2>
+<p>The Application uses YouTube API Services. By using the Application, the operator agrees to be bound by the YouTube Terms of Service (<a href="https://www.youtube.com/t/terms">https://www.youtube.com/t/terms</a>), and Google's data practices are governed by the Google Privacy Policy (<a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>).</p>
+<h2>7. Contact</h2>
+<p>If you have any questions regarding this Privacy Policy or data handling practices, please contact:</p>
+<p>Email: jasang2009@gmail.com</p>
+</body></html>
